@@ -1,0 +1,602 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		510EDC382EFEC208004F9C01 /* flavortown_iosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510EDC372EFEC208004F9C01 /* flavortown_iosApp.swift */; };
+		510EDC3A2EFEC208004F9C01 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510EDC392EFEC208004F9C01 /* ContentView.swift */; };
+		510EDC3C2EFEC20B004F9C01 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 510EDC3B2EFEC20B004F9C01 /* Assets.xcassets */; };
+		510EDC3F2EFEC20B004F9C01 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 510EDC3E2EFEC20B004F9C01 /* Preview Assets.xcassets */; };
+		510EDC492EFEC20B004F9C01 /* flavortown_iosTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510EDC482EFEC20B004F9C01 /* flavortown_iosTests.swift */; };
+		510EDC532EFEC20B004F9C01 /* flavortown_iosUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510EDC522EFEC20B004F9C01 /* flavortown_iosUITests.swift */; };
+		510EDC552EFEC20B004F9C01 /* flavortown_iosUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510EDC542EFEC20B004F9C01 /* flavortown_iosUITestsLaunchTests.swift */; };
+		510EDC622EFEC35F004F9C01 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510EDC612EFEC35F004F9C01 /* Models.swift */; };
+		510EDC642EFECB63004F9C01 /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510EDC632EFECB63004F9C01 /* API.swift */; };
+		51ABBD2D2EFF13F4004159E7 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ABBD2C2EFF13F4004159E7 /* Keychain.swift */; };
+		51ABBD2F2EFF1D21004159E7 /* HomeVIew.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ABBD2E2EFF1D21004159E7 /* HomeVIew.swift */; };
+		51ABBD312EFF24D1004159E7 /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ABBD302EFF24D1004159E7 /* UserModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		510EDC452EFEC20B004F9C01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 510EDC2C2EFEC208004F9C01 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 510EDC332EFEC208004F9C01;
+			remoteInfo = "flavortown-ios";
+		};
+		510EDC4F2EFEC20B004F9C01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 510EDC2C2EFEC208004F9C01 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 510EDC332EFEC208004F9C01;
+			remoteInfo = "flavortown-ios";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		510EDC342EFEC208004F9C01 /* flavortown-ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "flavortown-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		510EDC372EFEC208004F9C01 /* flavortown_iosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = flavortown_iosApp.swift; sourceTree = "<group>"; };
+		510EDC392EFEC208004F9C01 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		510EDC3B2EFEC20B004F9C01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		510EDC3E2EFEC20B004F9C01 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		510EDC442EFEC20B004F9C01 /* flavortown-iosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "flavortown-iosTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		510EDC482EFEC20B004F9C01 /* flavortown_iosTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = flavortown_iosTests.swift; sourceTree = "<group>"; };
+		510EDC4E2EFEC20B004F9C01 /* flavortown-iosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "flavortown-iosUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		510EDC522EFEC20B004F9C01 /* flavortown_iosUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = flavortown_iosUITests.swift; sourceTree = "<group>"; };
+		510EDC542EFEC20B004F9C01 /* flavortown_iosUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = flavortown_iosUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		510EDC612EFEC35F004F9C01 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		510EDC632EFECB63004F9C01 /* API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = API.swift; sourceTree = "<group>"; };
+		51ABBD2C2EFF13F4004159E7 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		51ABBD2E2EFF1D21004159E7 /* HomeVIew.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVIew.swift; sourceTree = "<group>"; };
+		51ABBD302EFF24D1004159E7 /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		510EDC312EFEC208004F9C01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		510EDC412EFEC20B004F9C01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		510EDC4B2EFEC20B004F9C01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		510EDC2B2EFEC208004F9C01 = {
+			isa = PBXGroup;
+			children = (
+				510EDC362EFEC208004F9C01 /* flavortown-ios */,
+				510EDC472EFEC20B004F9C01 /* flavortown-iosTests */,
+				510EDC512EFEC20B004F9C01 /* flavortown-iosUITests */,
+				510EDC352EFEC208004F9C01 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		510EDC352EFEC208004F9C01 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				510EDC342EFEC208004F9C01 /* flavortown-ios.app */,
+				510EDC442EFEC20B004F9C01 /* flavortown-iosTests.xctest */,
+				510EDC4E2EFEC20B004F9C01 /* flavortown-iosUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		510EDC362EFEC208004F9C01 /* flavortown-ios */ = {
+			isa = PBXGroup;
+			children = (
+				510EDC612EFEC35F004F9C01 /* Models.swift */,
+				51ABBD302EFF24D1004159E7 /* UserModel.swift */,
+				510EDC632EFECB63004F9C01 /* API.swift */,
+				510EDC372EFEC208004F9C01 /* flavortown_iosApp.swift */,
+				510EDC392EFEC208004F9C01 /* ContentView.swift */,
+				51ABBD2E2EFF1D21004159E7 /* HomeVIew.swift */,
+				51ABBD2C2EFF13F4004159E7 /* Keychain.swift */,
+				510EDC3B2EFEC20B004F9C01 /* Assets.xcassets */,
+				510EDC3D2EFEC20B004F9C01 /* Preview Content */,
+			);
+			path = "flavortown-ios";
+			sourceTree = "<group>";
+		};
+		510EDC3D2EFEC20B004F9C01 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				510EDC3E2EFEC20B004F9C01 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		510EDC472EFEC20B004F9C01 /* flavortown-iosTests */ = {
+			isa = PBXGroup;
+			children = (
+				510EDC482EFEC20B004F9C01 /* flavortown_iosTests.swift */,
+			);
+			path = "flavortown-iosTests";
+			sourceTree = "<group>";
+		};
+		510EDC512EFEC20B004F9C01 /* flavortown-iosUITests */ = {
+			isa = PBXGroup;
+			children = (
+				510EDC522EFEC20B004F9C01 /* flavortown_iosUITests.swift */,
+				510EDC542EFEC20B004F9C01 /* flavortown_iosUITestsLaunchTests.swift */,
+			);
+			path = "flavortown-iosUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		510EDC332EFEC208004F9C01 /* flavortown-ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 510EDC582EFEC20B004F9C01 /* Build configuration list for PBXNativeTarget "flavortown-ios" */;
+			buildPhases = (
+				510EDC302EFEC208004F9C01 /* Sources */,
+				510EDC312EFEC208004F9C01 /* Frameworks */,
+				510EDC322EFEC208004F9C01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "flavortown-ios";
+			productName = "flavortown-ios";
+			productReference = 510EDC342EFEC208004F9C01 /* flavortown-ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+		510EDC432EFEC20B004F9C01 /* flavortown-iosTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 510EDC5B2EFEC20B004F9C01 /* Build configuration list for PBXNativeTarget "flavortown-iosTests" */;
+			buildPhases = (
+				510EDC402EFEC20B004F9C01 /* Sources */,
+				510EDC412EFEC20B004F9C01 /* Frameworks */,
+				510EDC422EFEC20B004F9C01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				510EDC462EFEC20B004F9C01 /* PBXTargetDependency */,
+			);
+			name = "flavortown-iosTests";
+			productName = "flavortown-iosTests";
+			productReference = 510EDC442EFEC20B004F9C01 /* flavortown-iosTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		510EDC4D2EFEC20B004F9C01 /* flavortown-iosUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 510EDC5E2EFEC20B004F9C01 /* Build configuration list for PBXNativeTarget "flavortown-iosUITests" */;
+			buildPhases = (
+				510EDC4A2EFEC20B004F9C01 /* Sources */,
+				510EDC4B2EFEC20B004F9C01 /* Frameworks */,
+				510EDC4C2EFEC20B004F9C01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				510EDC502EFEC20B004F9C01 /* PBXTargetDependency */,
+			);
+			name = "flavortown-iosUITests";
+			productName = "flavortown-iosUITests";
+			productReference = 510EDC4E2EFEC20B004F9C01 /* flavortown-iosUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		510EDC2C2EFEC208004F9C01 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					510EDC332EFEC208004F9C01 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					510EDC432EFEC20B004F9C01 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 510EDC332EFEC208004F9C01;
+					};
+					510EDC4D2EFEC20B004F9C01 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 510EDC332EFEC208004F9C01;
+					};
+				};
+			};
+			buildConfigurationList = 510EDC2F2EFEC208004F9C01 /* Build configuration list for PBXProject "flavortown-ios" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 510EDC2B2EFEC208004F9C01;
+			productRefGroup = 510EDC352EFEC208004F9C01 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				510EDC332EFEC208004F9C01 /* flavortown-ios */,
+				510EDC432EFEC20B004F9C01 /* flavortown-iosTests */,
+				510EDC4D2EFEC20B004F9C01 /* flavortown-iosUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		510EDC322EFEC208004F9C01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				510EDC3F2EFEC20B004F9C01 /* Preview Assets.xcassets in Resources */,
+				510EDC3C2EFEC20B004F9C01 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		510EDC422EFEC20B004F9C01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		510EDC4C2EFEC20B004F9C01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		510EDC302EFEC208004F9C01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				510EDC622EFEC35F004F9C01 /* Models.swift in Sources */,
+				51ABBD312EFF24D1004159E7 /* UserModel.swift in Sources */,
+				510EDC3A2EFEC208004F9C01 /* ContentView.swift in Sources */,
+				510EDC642EFECB63004F9C01 /* API.swift in Sources */,
+				51ABBD2F2EFF1D21004159E7 /* HomeVIew.swift in Sources */,
+				510EDC382EFEC208004F9C01 /* flavortown_iosApp.swift in Sources */,
+				51ABBD2D2EFF13F4004159E7 /* Keychain.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		510EDC402EFEC20B004F9C01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				510EDC492EFEC20B004F9C01 /* flavortown_iosTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		510EDC4A2EFEC20B004F9C01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				510EDC552EFEC20B004F9C01 /* flavortown_iosUITestsLaunchTests.swift in Sources */,
+				510EDC532EFEC20B004F9C01 /* flavortown_iosUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		510EDC462EFEC20B004F9C01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 510EDC332EFEC208004F9C01 /* flavortown-ios */;
+			targetProxy = 510EDC452EFEC20B004F9C01 /* PBXContainerItemProxy */;
+		};
+		510EDC502EFEC20B004F9C01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 510EDC332EFEC208004F9C01 /* flavortown-ios */;
+			targetProxy = 510EDC4F2EFEC20B004F9C01 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		510EDC562EFEC20B004F9C01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		510EDC572EFEC20B004F9C01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		510EDC592EFEC20B004F9C01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"flavortown-ios/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.divpreet.flavortown-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		510EDC5A2EFEC20B004F9C01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"flavortown-ios/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.divpreet.flavortown-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		510EDC5C2EFEC20B004F9C01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.divpreet.flavortown-iosTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/flavortown-ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/flavortown-ios";
+			};
+			name = Debug;
+		};
+		510EDC5D2EFEC20B004F9C01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.divpreet.flavortown-iosTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/flavortown-ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/flavortown-ios";
+			};
+			name = Release;
+		};
+		510EDC5F2EFEC20B004F9C01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.divpreet.flavortown-iosUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "flavortown-ios";
+			};
+			name = Debug;
+		};
+		510EDC602EFEC20B004F9C01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.divpreet.flavortown-iosUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "flavortown-ios";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		510EDC2F2EFEC208004F9C01 /* Build configuration list for PBXProject "flavortown-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510EDC562EFEC20B004F9C01 /* Debug */,
+				510EDC572EFEC20B004F9C01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		510EDC582EFEC20B004F9C01 /* Build configuration list for PBXNativeTarget "flavortown-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510EDC592EFEC20B004F9C01 /* Debug */,
+				510EDC5A2EFEC20B004F9C01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		510EDC5B2EFEC20B004F9C01 /* Build configuration list for PBXNativeTarget "flavortown-iosTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510EDC5C2EFEC20B004F9C01 /* Debug */,
+				510EDC5D2EFEC20B004F9C01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		510EDC5E2EFEC20B004F9C01 /* Build configuration list for PBXNativeTarget "flavortown-iosUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510EDC5F2EFEC20B004F9C01 /* Debug */,
+				510EDC602EFEC20B004F9C01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 510EDC2C2EFEC208004F9C01 /* Project object */;
+}
