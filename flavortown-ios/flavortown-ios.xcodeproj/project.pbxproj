@@ -19,6 +19,7 @@
 		51ABBD2D2EFF13F4004159E7 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ABBD2C2EFF13F4004159E7 /* Keychain.swift */; };
 		51ABBD2F2EFF1D21004159E7 /* HomeVIew.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ABBD2E2EFF1D21004159E7 /* HomeVIew.swift */; };
 		51ABBD312EFF24D1004159E7 /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51ABBD302EFF24D1004159E7 /* UserModel.swift */; };
+		51F763962F013F7C009DBA97 /* Jua-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 51F763952F013F7C009DBA97 /* Jua-Regular.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -54,6 +55,8 @@
 		51ABBD2C2EFF13F4004159E7 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
 		51ABBD2E2EFF1D21004159E7 /* HomeVIew.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVIew.swift; sourceTree = "<group>"; };
 		51ABBD302EFF24D1004159E7 /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
+		51F763942F013BE2009DBA97 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		51F763952F013F7C009DBA97 /* Jua-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Jua-Regular.ttf"; path = "../../../../../Downloads/Jua/Jua-Regular.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -104,6 +107,8 @@
 		510EDC362EFEC208004F9C01 /* flavortown-ios */ = {
 			isa = PBXGroup;
 			children = (
+				51F763942F013BE2009DBA97 /* Info.plist */,
+				51F763922F013BC2009DBA97 /* Fonts */,
 				510EDC612EFEC35F004F9C01 /* Models.swift */,
 				51ABBD302EFF24D1004159E7 /* UserModel.swift */,
 				510EDC632EFECB63004F9C01 /* API.swift */,
@@ -140,6 +145,14 @@
 				510EDC542EFEC20B004F9C01 /* flavortown_iosUITestsLaunchTests.swift */,
 			);
 			path = "flavortown-iosUITests";
+			sourceTree = "<group>";
+		};
+		51F763922F013BC2009DBA97 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				51F763952F013F7C009DBA97 /* Jua-Regular.ttf */,
+			);
+			path = Fonts;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -246,6 +259,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				51F763962F013F7C009DBA97 /* Jua-Regular.ttf in Resources */,
 				510EDC3F2EFEC20B004F9C01 /* Preview Assets.xcassets in Resources */,
 				510EDC3C2EFEC20B004F9C01 /* Assets.xcassets in Resources */,
 			);
@@ -439,6 +453,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"flavortown-ios/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "flavortown-ios/Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -467,6 +482,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"flavortown-ios/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "flavortown-ios/Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

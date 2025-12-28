@@ -31,35 +31,64 @@ struct ContentView: View {
         }
     }
     private var setupView: some View {
-        NavigationStack{
-            Form {
-                Section("Flavortown") {
-                    Text("Enter your API key and flavortown display name to continue")
-                        .foregroundStyle(.secondary)
-                }
-                Section("Credentials") {
-                    SecureField("API Key", text: $apiKey)
-                        .textInputAutocapitalization(.never)
-                        .autocorrectionDisabled()
-                    TextField("Display Name", text: $displayName)
-                        .textInputAutocapitalization(.never)
-                        .autocorrectionDisabled()
-                }
-                if let error {
-                    Section{
-                        Text(error)
-                            .foregroundStyle(.red)
-                    }
+        ZStack{
+            Color("color-bg")
+                .edgesIgnoringSafeArea(.all)
+            VStack{
+                Spacer()
+                VStack{
+                    Image("chef")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 200, height: 200)
+                        .clipped()
+                    
+                    Text("Flavortown")
+                        .font(Font.custom("Jua-Regular", fixedSize: 48))
+                        .foregroundColor(Color("text-body"))
                 }
                 
-                Section {
-                    Button("Continue") {
-                        save()
-                    }
-                    .disabled(apiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || displayName.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                VStack{
+                    SecureField("API Key", text: $apiKey)
+                        .font(Font.custom("Jua-Regular", fixedSize: 16))
+                        .padding()
+                        .background(Color("color-bg"))
+                        .cornerRadius(12)
+                        .overlay{
+                            RoundedRectangle(cornerRadius: 8)
+                                .stroke(Color("blue-500"), lineWidth: 4)
+                        }
+                        .padding(.horizontal, 40)
+                    
+                    TextField("Display Name", text: $displayName)
+                        .font(Font.custom("Jua-Regular", fixedSize: 16))
+                        .padding()
+                        .background(Color("color-bg"))
+                        .cornerRadius(12)
+                        .overlay {
+                            RoundedRectangle(cornerRadius: 8)
+                                .stroke(Color("yellow-300"), lineWidth: 4)
+                            
+                        }
+                        .padding(.horizontal, 40)
+                        .padding(.vertical, 4)
                 }
+                
+                Button("save") {
+                    save()
+                }
+                .foregroundColor(.white)
+                .font(Font.custom("Jua-Regular", fixedSize: 16))
+                .padding(.vertical, 8)
+                .padding(.horizontal, 12)
+                .background(Color("text-muted"))
+                .cornerRadius(6)
+                .frame(width: 120, height: 30)
+            
+
+                
+                Spacer()
             }
-            .navigationTitle("set up")
         }
     }
     

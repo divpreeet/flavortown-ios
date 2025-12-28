@@ -27,6 +27,8 @@ struct API {
     let apiKey: String
     private let baseURL = URL(string: "https://flavortown.hackclub.com")!
 
+    private static let projectID = 2338
+    
     private var trimmedKey: String{
         apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
     }
@@ -45,6 +47,9 @@ struct API {
         request.httpMethod = "GET"
         request.setValue("application/json", forHTTPHeaderField: "Accept")
         request.setValue("Bearer \(trimmedKey)", forHTTPHeaderField: "Authorization")
+        
+        request.setValue("true", forHTTPHeaderField: "X-Flavortown-Ext-\(Self.projectID)")
+        
 
         let (data, response) = try await URLSession.shared.data(for: request)
 
