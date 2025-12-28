@@ -84,6 +84,13 @@ struct ContentView: View {
                 .background(Color("text-muted"))
                 .cornerRadius(6)
                 .frame(width: 120, height: 30)
+                
+                if let error = error {
+                    Text(error)
+                        .foregroundColor(Color("red-500"))
+                        .font(.subheadline)
+                        .padding(.top, 10)
+                }
             
 
                 
@@ -97,13 +104,15 @@ struct ContentView: View {
         let name = displayName.trimmingCharacters(in: .whitespacesAndNewlines)
         
         guard !key.isEmpty else {
-            error = "api key is required";
+            error = "an api key is required";
             return
         }
         guard !name.isEmpty else {
-            error = "display name is required";
+            error = "a display name is required";
             return
         }
+        
+        error = nil
         
         let ok1 = Keychain.saveApi(key)
         let ok2 = Keychain.saveDisplay(name)
